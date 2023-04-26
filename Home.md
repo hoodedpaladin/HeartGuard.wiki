@@ -31,11 +31,16 @@ Rules take the form of:
 * allow host:domain (enable a domain that is common to several apps, like apis.google.com)
 * allow package:packagename host:domain
 * allow package:packagename ipv4:x.x.x.x (IPV4 is also implemented so far)
-* sticky can be added to allow rules to prevent them from instantaneous deletion
+* (sticky can be added to allow rules to prevent them from instantaneous deletion)
 * partner name:PartnerName totp:SECRETHASH (all pending rules will be expedited if your accountability partner, who has an Authenticator app with the SECRETHASH loaded in it, tells you the 6-digit key and you enter it within 2 minutes)
 * partner name:PartnerName password:PASSWORD (all pending rules will be expedited if you enter the password your accountability partner has)
+* (these passwords will be hidden from the user, but they are NOT securely stored! Do not use a password from anywhere else!)
+
+If an app is whitelisted, specific domain rules can be added to it instantaneously (if you plan on un-whitelisting it later). Or, you can lower the delay for a specific app you are configuring, and then delete that delay rule when you are finished.
 
 
 ## Possible Next Steps
 Besides hardening, optimizing, and basic UI improvements, here are some other ideas for further development:
-* different delay for apps that are being "trialled" (i.e. the user needs to get them into a working state before subjecting them to the full delay for every change). Or apps that are being switched from whitelisted to filtered.
+* better support for ipv4 and ipv6
+* block domain names at the DNS level? (May not work on an app-specific basis)
+* UI window for "raw editing" all of the rules
