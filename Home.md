@@ -30,7 +30,10 @@ Rules take the form of:
 * allow package:packagename (whitelist a whole app)
 * allow host:domain (enable a domain that is common to several apps, like apis.google.com)
 * allow package:packagename host:domain
-* allow package:packagename ipv4:x.x.x.x (IPV4 is also implemented so far)
+* allow package:packagename ip:x.x.x.x (IPV4 or IPV6 exact address)
+* allow package:packagename ip:x.x.x.x/24 (IPV4 subnet)
+* allow package:packagename directip (this allows IPV4 addresses with no corresponding DNS result. Useful for apps that do raw IP on the backend without allowing the user to abuse IP addresses.)
+* allow uid:x (useful for built-in apps that use a common UID like 1000)
 * (sticky can be added to allow rules to prevent them from instantaneous deletion)
 * partner name:PartnerName totp:SECRETHASH (all pending rules will be expedited if your accountability partner, who has an Authenticator app with the SECRETHASH loaded in it, tells you the 6-digit key and you enter it within 2 minutes)
 * partner name:PartnerName password:PASSWORD (all pending rules will be expedited if you enter the password your accountability partner has)
