@@ -64,6 +64,7 @@ Whitelisting Plucky and browsing the internet with it is a better way to browse 
 * You should enable "Always-on VPN" in the VPN options so that HeartGuard stays on
 * Whitelisted apps will not work correctly if you have "capture all traffic" turned off, unless you uncheck "Block connections without VPN" in the VPN settings.
 * Many limitations/caveats from NetGuard also apply to HeartGuard. Please read the information and FAQs for NetGuard [here](https://github.com/M66B/NetGuard/tree/master)
+* Translations are not done for any language besides English. Other locales may see English text or outdated text from NetGuard.
 
 ## Advanced Rules
 There are some other rules that must be entered manually that may be useful to you.
