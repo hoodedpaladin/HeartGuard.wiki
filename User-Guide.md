@@ -59,6 +59,7 @@ HeartGuard was designed to work with Plucky (a browser with more advanced filtra
 Whitelisting Plucky and browsing the internet with it is a better way to browse the web than enabling specific domains using HeartGuard. HeartGuard is best for filtering non-browser apps that only access a few specific domains.
 
 ## Limitations
+* You should probably turn off "Wifi Calling" or "IP Calling" so that HeartGuard doesn't interfere with your regular calls.
 * The first time you enable HeartGuard, you must accept it as a new VPN in the screen that pops up.
 * Since this acts as a VPN, you can't use other VPNs in conjunction with HeartGuard.
 * You should enable "Always-on VPN" in the VPN options so that HeartGuard stays on
