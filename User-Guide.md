@@ -74,5 +74,5 @@ allow uid:####
 * This whitelists apps based on a UID. This is convenient for system UIDs like 1000, 1001, 1002.
 
 allow package:xxxx directip
-* This allows traffic for an app that contacts IP addresses without DNS queries. This can happen for some apps that contact a large number of servers, like videoconferencing software. Alternately you could allow the IP addresses individually, but "directip" is the more convenient way.
+* This allows traffic for an app that contacts IP addresses without DNS queries. This can happen for some apps that contact a large pool of backend servers without specifically DNSing them, like videoconferencing software. Alternately you could allow the IP addresses individually, but "directip" is the more convenient way.
 * Example: allow package:com.microsoft.teams directip
