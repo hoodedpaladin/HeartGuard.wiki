@@ -2,6 +2,10 @@
 
 NetGuard is an app that works as a software VPN on your phone. All traffic must run through it (except for whitelisted apps). For non-whitelisted apps, TCP and UDP traffic is not allowed unless the domain is permitted. HeartGuard takes NetGuard's code (which GPL-3.0 licensed) and makes all relevant settings subject to a delay timer, ala Plucky.
 
+## User Guide
+
+The best page to read first about HeartGuard is https://github.com/hoodedpaladin/HeartGuard/wiki/User-Guide
+
 ## Feature Overview
 Here is a view of the main UI. Trusted apps have a green network icon. Untrusted apps have a red network icon, and the number shown is a count of the allowed access rules.
 
@@ -40,10 +44,3 @@ Rules take the form of:
 * (these passwords will be hidden from the user, but they are NOT securely stored! Do not use a password from anywhere else!)
 
 If an app is whitelisted, specific domain rules can be added to it instantaneously (if you plan on un-whitelisting it later). Or, you can lower the delay for a specific app you are configuring, and then delete that delay rule when you are finished.
-
-
-## Possible Next Steps
-Besides hardening, optimizing, and basic UI improvements, here are some other ideas for further development:
-* better support for ipv4 and ipv6
-* block domain names at the DNS level? (May not work on an app-specific basis)
-* UI window for "raw editing" all of the rules
