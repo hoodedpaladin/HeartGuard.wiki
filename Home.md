@@ -28,7 +28,7 @@ In general, HeartGuard takes all the features of NetGuard and makes the delay sy
 
 Rules take the form of:
 * delay n (delays the addition of permissive rules and the deletion of restrictive rules by n seconds)
-* delay n package:packagename (lessens the main delay for rules that affect a specific app)
+* delay package:packagename n (lessens the main delay for rules that affect a specific app)
 * feature enabled (the main enable switch for running the VPN)
 * feature system (when this is off, system apps are whitelisted by default)
 * allow package:packagename (whitelist a whole app)
